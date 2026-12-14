@@ -4,7 +4,7 @@
 
 El sistema KARDEX ya tiene la infraestructura básica para códigos de barras:
 
-### ✅ Lo que ya existe:
+### Sí Lo que ya existe:
 1. **Modelo Producto** tiene campo `codigo_barras` (único, opcional)
 2. **Búsqueda** ya incluye código de barras en `getProductos`
 3. **Flujo de stock** funciona correctamente:
@@ -109,10 +109,10 @@ Cliente escanea → Busca producto → Agrega a pedido → Pedido pendiente
 
 ## Próximos Pasos de Implementación
 
-1. ✅ Crear endpoint específico para búsqueda por código de barras
-2. ✅ Crear componente BarcodeScanner reutilizable
-3. ✅ Integrar escáner en formulario de ventas
-4. ✅ Integrar escáner en formulario de compras
-5. ✅ Integrar escáner en ajustes de inventario
-6. ✅ Mejorar búsqueda para aceptar código de barras en todos los formularios
+1. Sí Crear endpoint específico para búsqueda por código de barras
+2. Sí Crear componente BarcodeScanner reutilizable
+3. Sí Integrar escáner en formulario de ventas
+4. Sí Integrar escáner en formulario de compras
+5. Sí Integrar escáner en ajustes de inventario
+6. Sí Mejorar búsqueda para aceptar código de barras en todos los formularios
 

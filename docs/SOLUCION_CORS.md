@@ -1,11 +1,11 @@
-# 🔧 Solución para CORS en Desarrollo Local
+# Solución para CORS en Desarrollo Local
 
-## ✅ Cambios Realizados
+## Sí Cambios Realizados
 
 1. **Proxy en Next.js**: Configurado un proxy en `next.config.js` que reescribe `/api-proxy/*` a la URL de Railway
 2. **ApiService actualizado**: Modificado para usar el proxy automáticamente en desarrollo local cuando se detecta una URL de Railway
 
-## 🚀 Cómo Funciona
+## Cómo Funciona
 
 - **En desarrollo local** (`npm run dev`):
   - Si `NEXT_PUBLIC_API_URL` apunta a Railway, las peticiones usan `/api-proxy`
@@ -15,7 +15,7 @@
   - Usa directamente la URL del backend configurada en variables de entorno
   - No usa proxy (el backend permite el origen de Vercel)
 
-## 📋 Para Usar
+## Para Usar
 
 1. **Reiniciar el servidor** (importante):
    ```bash
@@ -27,7 +27,7 @@
    - Abre `http://localhost:3000`
    - El estado del backend debería mostrarse correctamente
 
-## 🔍 Si Aún No Funciona
+## Si Aún No Funciona
 
 1. Verifica que `.env.local` existe y tiene:
    ```

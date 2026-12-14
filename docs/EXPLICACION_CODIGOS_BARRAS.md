@@ -1,6 +1,6 @@
 # Explicación: Cómo Funcionan los Códigos de Barras
 
-## 🔍 ¿Cómo Funcionan los Códigos de Barras?
+## ¿Cómo Funcionan los Códigos de Barras?
 
 ### Concepto Básico
 
@@ -42,7 +42,7 @@ Cuando escaneas:
 - Se usa para productos de alto valor o con números de serie
 - El stock se maneja por unidades individuales
 
-## 🏪 En Tu Sistema KARDEX
+## En Tu Sistema KARDEX
 
 ### Configuración Actual
 
@@ -69,7 +69,7 @@ Flujo de compra:
 5. Cuando marcas como PROCESADA: Stock aumenta de 50 a 70
 ```
 
-## 🔄 Tu Problema Actual
+## Tu Problema Actual
 
 ### Lo que quieres hacer:
 
@@ -84,7 +84,7 @@ Actualmente, cuando escaneas en el formulario de compra, el producto se agrega c
 - Escanear múltiples veces el mismo código (si recibes 20 unidades)
 - O escanear una vez y luego ingresar la cantidad manualmente
 
-## 💡 Solución: Modo Híbrido con Contador
+## Solución: Modo Híbrido con Contador
 
 ### Propuesta de Mejora:
 
@@ -112,7 +112,7 @@ Actualmente, cuando escaneas en el formulario de compra, el producto se agrega c
 9. Marcas como PROCESADA → Stock aumenta en 18
 ```
 
-## 🛠️ Implementación Propuesta
+## Implementación Propuesta
 
 ### Mejoras al Componente BarcodeScanner:
 
@@ -129,7 +129,7 @@ Actualmente, cuando escaneas en el formulario de compra, el producto se agrega c
    - Opción de verificar con escáner lo que realmente llegó
    - Ajustar cantidades antes de confirmar
 
-## 📊 Comparación de Flujos
+## Comparación de Flujos
 
 ### Flujo Actual (Simple):
 ```
@@ -144,7 +144,7 @@ Cuando llega mercancía: Verificas con escáner → Ajustas cantidades →
 Marcas PROCESADA → Stock aumenta solo de lo verificado
 ```
 
-## ❓ Preguntas para Ti
+## Preguntas para Ti
 
 1. **¿Cómo recibes los productos?**
    - ¿Vienen en cajas con etiquetas de código de barras?

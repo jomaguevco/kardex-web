@@ -1,12 +1,12 @@
-# ✅ Proxy Funcionando Correctamente
+# Sí Proxy Funcionando Correctamente
 
-## 🎉 Estado Actual
+## Estado Actual
 
 El proxy de Next.js está funcionando correctamente:
-- ✅ `/api-proxy/health` devuelve 200 OK
-- ✅ `/api-proxy/auth/login` devuelve 200 OK con token
+- Sí `/api-proxy/health` devuelve 200 OK
+- Sí `/api-proxy/auth/login` devuelve 200 OK con token
 
-## 🔄 Si Aún Ves Error 500 en el Navegador
+## Si Aún Ves Error 500 en el Navegador
 
 1. **Reinicia el servidor Next.js** (IMPORTANTE):
    ```bash
@@ -27,6 +27,6 @@ El proxy de Next.js está funcionando correctamente:
    - Verifica que el status sea 200 (no 500)
    - Revisa la respuesta del servidor
 
-## 🚨 Si el Problema Persiste
+## Si el Problema Persiste
 
 El servidor Next.js necesita reiniciarse para aplicar los cambios en `next.config.js`. Una vez reiniciado, el proxy debería funcionar correctamente en el navegador también.

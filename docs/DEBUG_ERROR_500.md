@@ -1,13 +1,13 @@
-# 🔍 Debug del Error 500
+# Debug del Error 500
 
-## ✅ Logs Agregados
+## Sí Logs Agregados
 
 He agregado logs detallados en `api.ts` para ayudar a diagnosticar el problema:
 
 1. **Log de configuración inicial**: Verás `[ApiService] baseURL: ...` al cargar la página
 2. **Log de errores en POST**: Verás `[ApiService] Error en POST:` con detalles completos si falla
 
-## 🔧 Pasos para Diagnosticar
+## Pasos para Diagnosticar
 
 1. **Abre la consola del navegador** (F12 → Console)
 
@@ -26,7 +26,7 @@ He agregado logs detallados en `api.ts` para ayudar a diagnosticar el problema:
    - Revisa los headers de la petición
    - Revisa la respuesta del servidor
 
-## 🚨 Posibles Causas
+## Posibles Causas
 
 1. **El servidor Next.js necesita reiniciarse**: 
    - Detén el servidor (Ctrl+C)

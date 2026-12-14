@@ -7,7 +7,7 @@
 ## Qué es
 
 Panel web del **sistema de ventas e inventario Kardex**. Consume la API de
-[`kardex.com_backend`](https://github.com/jomaguevco/kardex.com_backend) y está desplegado en
+[`kardex-api`](https://github.com/jomaguevco/kardex-api) y está desplegado en
 **[kardex-com.vercel.app](https://kardex-com.vercel.app)**.
 
 ## Módulos
@@ -41,7 +41,7 @@ Otros comandos: `npm run build`, `npm run start`, `npm run type-check`.
 
 ## Repositorios relacionados
 
-- [`kardex.com_backend`](https://github.com/jomaguevco/kardex.com_backend): API REST
+- [`kardex-api`](https://github.com/jomaguevco/kardex-api): API REST
 - [`chatdex`](https://github.com/jomaguevco/chatdex): chatbot de WhatsApp con voz que registra pedidos en Kardex
 
 ---

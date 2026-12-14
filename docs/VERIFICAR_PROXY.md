@@ -1,4 +1,4 @@
-# 🔍 Verificación del Proxy
+# Verificación del Proxy
 
 ## Pasos para Diagnosticar:
 

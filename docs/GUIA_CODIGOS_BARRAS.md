@@ -1,10 +1,10 @@
 # Guía Completa: Integración de Códigos de Barras en KARDEX
 
-## 📋 Resumen del Sistema
+## Resumen del Sistema
 
 El sistema KARDEX ahora está completamente integrado con códigos de barras. Puedes usar escáneres de códigos de barras para registrar productos en **compras**, **ventas**, **ajustes de inventario** y **pedidos**.
 
-## 🔄 Flujo Completo del Sistema
+## Flujo Completo del Sistema
 
 ### 1. COMPRAS (Entrada de Mercancía)
 
@@ -64,7 +64,7 @@ El sistema KARDEX ahora está completamente integrado con códigos de barras. Pu
 - El sistema valida stock disponible
 - Al procesar el envío, el stock disminuye
 
-## 🛠️ Componentes Técnicos Implementados
+## Componentes Técnicos Implementados
 
 ### Backend
 
@@ -88,11 +88,11 @@ El sistema KARDEX ahora está completamente integrado con códigos de barras. Pu
      - Manejo de errores
 
 2. **Integración en formularios:**
-   - ✅ Ventas: `NuevaVentaForm.tsx`
-   - ✅ Compras: `NuevaCompraForm.tsx`
-   - ✅ Ajustes: `AjusteInventarioForm.tsx`
+   - Sí Ventas: `NuevaVentaForm.tsx`
+   - Sí Compras: `NuevaCompraForm.tsx`
+   - Sí Ajustes: `AjusteInventarioForm.tsx`
 
-## 📊 Gestión de Stock Automática
+## Gestión de Stock Automática
 
 ### Compras
 - **PENDIENTE**: No afecta stock
@@ -107,7 +107,7 @@ El sistema KARDEX ahora está completamente integrado con códigos de barras. Pu
 - **ENTRADA_AJUSTE_POSITIVO**: Aumenta stock
 - **SALIDA_AJUSTE_NEGATIVO**: Disminuye stock (valida disponibilidad)
 
-## 🎯 Cómo Usar el Escáner
+## Cómo Usar el Escáner
 
 ### Opción 1: Escáner USB/Bluetooth
 1. Conecta tu escáner de códigos de barras
@@ -128,14 +128,14 @@ El sistema KARDEX ahora está completamente integrado con códigos de barras. Pu
 3. Selecciona de la lista
 4. Agrega manualmente
 
-## ⚠️ Validaciones Importantes
+## Validaciones Importantes
 
 1. **Stock disponible**: El sistema valida stock antes de permitir ventas
 2. **Producto único**: No permite agregar el mismo producto dos veces
 3. **Código de barras único**: Cada código solo puede estar en un producto
 4. **Productos activos**: Solo busca productos activos
 
-## 🔍 Troubleshooting
+## Troubleshooting
 
 ### El escáner no encuentra el producto
 - Verifica que el producto tenga código de barras asignado
@@ -152,7 +152,7 @@ El sistema KARDEX ahora está completamente integrado con códigos de barras. Pu
 - Verifica que no esté duplicado en la lista
 - Revisa la consola del navegador para errores
 
-## 📝 Próximas Mejoras Posibles
+## Próximas Mejoras Posibles
 
 1. **Escáner de cámara**: Integración con API de cámara del navegador
 2. **Lectura de códigos QR**: Soporte para códigos QR además de barras

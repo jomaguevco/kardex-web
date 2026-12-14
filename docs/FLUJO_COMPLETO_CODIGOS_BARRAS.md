@@ -1,6 +1,6 @@
 # Flujo Completo: Códigos de Barras en KARDEX
 
-## 🎯 Respuesta Directa a Tu Pregunta
+## Respuesta Directa a Tu Pregunta
 
 **SÍ, exactamente así funciona:**
 
@@ -12,7 +12,7 @@
 
 **NO necesitas escanear cada unidad individual.** El código de barras identifica el PRODUCTO, no cada unidad.
 
-## 📦 Ejemplo Práctico Completo
+## Ejemplo Práctico Completo
 
 ### Paso 1: Registrar Producto (UNA SOLA VEZ)
 
@@ -46,7 +46,7 @@ Stock inicial: 100 unidades
 8. Stock se reduce automáticamente: 100 → 95
 ```
 
-## 🔄 Flujo Completo del Sistema
+## Flujo Completo del Sistema
 
 ### COMPRAS (Entrada de Stock)
 
@@ -76,7 +76,7 @@ Stock inicial: 100 unidades
    → Se registra en KARDEX como SALIDA_VENTA
 ```
 
-## ✅ Ventajas del Sistema
+## Sí Ventajas del Sistema
 
 1. **Identificación Automática**: El código de barras identifica el producto automáticamente
 2. **No necesitas buscar**: No tienes que escribir nombres o buscar en listas
@@ -84,7 +84,7 @@ Stock inicial: 100 unidades
 4. **Trazabilidad**: Todo queda registrado en KARDEX
 5. **Flexible**: Puedes escanear múltiples veces O ingresar cantidad manualmente
 
-## 🎯 Resumen
+## Resumen
 
 **Tu pregunta:** "¿Necesito escanear cada unidad o solo el código identifica el producto?"
 
@@ -96,7 +96,7 @@ Stock inicial: 100 unidades
   - Escanear múltiples veces (cada escaneo suma 1)
 - El stock se reduce automáticamente al confirmar la venta
 
-## 💡 Recomendación de Uso
+## Recomendación de Uso
 
 **Para VENTAS (salida rápida):**
 - Escanea 1 vez → Ingresa cantidad → Más rápido
